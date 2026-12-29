@@ -1,0 +1,15 @@
+{
+  "name": "timeline-travel-video",
+  "owner": { "name": "Prabhjyot Singh", "url": "https://github.com/ps-prabhjyotsingh" },
+  "metadata": { "description": "Turn a Google Maps Timeline export into a vertical travel animation" },
+  "plugins": [
+    {
+      "name": "timeline-travel-video",
+      "source": "./",
+      "description": "Turns a Google Maps Timeline export into a 9:16 travel video: satellite globe, one colour per trip, running km counter",
+      "license": "MIT",
+      "strict": false,
+      "skills": ["./"]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+# Your location history must never be committed: it shows where you live and work.
+*.json
+!tests/*.json
+!.claude-plugin/*.json
+*.mp4
+*.mov
+output/
+work/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+*.skill
